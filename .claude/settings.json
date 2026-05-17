@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(C:\\Users\\Chata\\parla-italiano\\**)",
+      "Write(C:\\Users\\Chata\\parla-italiano\\**)",
+      "Edit(C:\\Users\\Chata\\parla-italiano\\**)",
+      "Bash(*)",
+      "PowerShell(*)"
+    ],
+    "defaultMode": "acceptEdits"
+  }
+}

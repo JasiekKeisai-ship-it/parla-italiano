@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Parla Italiano",
+    "slug": "parla-italiano",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF8EC"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.parlaitaliano.app"
+    },
+    "android": {
+      "package": "com.parlaitaliano.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF8EC"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": []
+  }
+}
