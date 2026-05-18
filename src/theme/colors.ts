@@ -63,19 +63,28 @@ export const colors = {
   purpleLight: '#EDE0EF',
 
   shadow: 'rgba(74, 47, 23, 0.10)',
+
+  // === Flaga włoska ===
+  flagGreen: '#009246',
+  flagGreenDark: '#006B33',
+  flagGreenLight: '#D4EDDA',
+  flagRed: '#CE2B37',
+  flagRedDark: '#A01E28',
+  flagRedLight: '#FADADD',
+  flagWhite: '#FFFFFF',
 } as const;
 
 export type ColorName = keyof typeof colors;
 
-/** Gradienty miast — używane jako tła kart i fallback dla zdjęć */
+/** Gradienty miast — fallback gdy zdjęcie nie jest dostępne */
 export const cityGradients = {
-  Roma: ['#F5D9C5', '#C66B3D'],
-  Napoli: ['#FBE9C0', '#E8A93C'],
-  Amalfi: ['#E0EEF4', '#9CC8D9'],
-  Firenze: ['#F5E6CC', '#B98220'],
-  Venezia: ['#E1E8CC', '#7A8B4F'],
-  Milano: ['#EADDC9', '#8C7B6A'],
-  default: ['#FAF1E0', '#F5D9C5'],
+  Roma: ['#2A1200', '#8B3A1A'],
+  Napoli: ['#0D2B4A', '#1A5276'],
+  Amalfi: ['#0A2540', '#006B33'],
+  Firenze: ['#2C1A00', '#7D5A00'],
+  Venezia: ['#0D1B3E', '#1A3A6B'],
+  Milano: ['#1A1A2E', '#3D3D5C'],
+  default: ['#1C1C1C', '#4A2318'],
 } as const;
 
 export type CityName = keyof typeof cityGradients;

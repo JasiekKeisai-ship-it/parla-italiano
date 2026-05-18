@@ -32,7 +32,8 @@ const MainLayout: React.FC = () => (
     </div>
     <nav style={{
       backgroundColor: colors.white,
-      borderTop: `1px solid ${colors.sand}`,
+      borderTop: '3px solid transparent',
+      borderImage: 'linear-gradient(to right, #009246, #ffffff, #CE2B37) 1',
       display: 'flex',
       height: 64,
       flexShrink: 0,
@@ -49,7 +50,7 @@ const MainLayout: React.FC = () => (
             justifyContent: 'center',
             textDecoration: 'none',
             gap: 2,
-            color: isActive ? colors.terracottaDark : colors.inkMuted,
+            color: isActive ? colors.flagGreenDark : colors.inkMuted,
           })}
         >
           {({ isActive }) => (
@@ -57,8 +58,9 @@ const MainLayout: React.FC = () => (
               <div style={{
                 width: 38, height: 38, borderRadius: 19,
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
-                backgroundColor: isActive ? colors.terracottaLight : 'transparent',
+                backgroundColor: isActive ? colors.flagGreenLight : 'transparent',
                 fontSize: 20,
+                transition: 'background-color 0.2s',
               }}>
                 {t.emoji}
               </div>

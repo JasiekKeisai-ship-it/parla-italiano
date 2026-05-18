@@ -50,20 +50,21 @@ export const DayCard: React.FC<DayCardProps> = ({ day, status, onPress, style })
         }}>
           <div style={{
             width: 56, height: 56, borderRadius: 16,
-            backgroundColor: 'rgba(255,255,255,0.85)',
+            backgroundColor: 'rgba(255,255,255,0.18)',
+            border: '1px solid rgba(255,255,255,0.3)',
             display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
             marginRight: spacing.md, flexShrink: 0,
           }}>
-            <span style={{ fontSize: 9, fontWeight: '800', color: colors.terracottaDark, letterSpacing: 1 }}>DZIEŃ</span>
-            <span style={{ ...typography.h2, color: colors.terracottaDark, fontSize: 22, lineHeight: '26px' }}>{day.day}</span>
+            <span style={{ fontSize: 9, fontWeight: '800', color: 'rgba(255,255,255,0.7)', letterSpacing: 1 }}>DZIEŃ</span>
+            <span style={{ ...typography.h2, color: colors.white, fontSize: 22, lineHeight: '26px' }}>{day.day}</span>
           </div>
           <div style={{ flex: 1, minWidth: 0, textAlign: 'left' }}>
-            <div style={{ ...typography.eyebrow, color: 'rgba(42,31,23,0.7)' }}>{day.city.toUpperCase()}</div>
-            <div style={{ ...typography.h3, color: colors.ink, marginTop: 2 }}>{day.title}</div>
-            <div style={{ ...typography.small, color: colors.inkSoft, marginTop: 2 }}>{day.goal}</div>
+            <div style={{ ...typography.eyebrow, color: 'rgba(255,255,255,0.6)' }}>{day.city.toUpperCase()}</div>
+            <div style={{ ...typography.h3, color: colors.white, marginTop: 2 }}>{day.title}</div>
+            <div style={{ ...typography.small, color: 'rgba(255,255,255,0.75)', marginTop: 2 }}>{day.goal}</div>
             <div style={{ display: 'flex', flexDirection: 'row', gap: spacing.md, marginTop: spacing.sm }}>
-              <span style={{ ...typography.tiny, color: colors.inkSoft }}>⏱ {day.estimatedMinutes} min</span>
-              <span style={{ ...typography.tiny, color: colors.inkSoft }}>+{day.xpReward} XP</span>
+              <span style={{ ...typography.tiny, color: 'rgba(255,255,255,0.55)' }}>⏱ {day.estimatedMinutes} min</span>
+              <span style={{ ...typography.tiny, color: 'rgba(255,255,255,0.55)' }}>+{day.xpReward} XP</span>
             </div>
           </div>
           <span style={{ fontSize: 28, marginLeft: spacing.sm }}>{statusIcon(status, day.emoji)}</span>

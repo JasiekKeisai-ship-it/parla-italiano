@@ -10,7 +10,7 @@ export const ConversationListScreen: React.FC = () => {
   const { user } = useUser();
 
   const conversations = JOURNEY_DAYS
-    .filter((d) => d.day <= user.currentDay || user.completedDays.includes(d.day))
+    .filter((d) => import.meta.env.DEV || d.day <= user.currentDay || user.completedDays.includes(d.day))
     .map((d) => ({
       ...d.finalConversation,
       dayNumber: d.day,
